@@ -14,8 +14,8 @@ I build reporting and analytics workflows from Riyadh, Saudi Arabia. My work con
 
 ## Selected work
 
-- **[Commercial and sales performance](https://aalaklabi.com/en/work/sales-and-orders/)** · A Power BI report that traces list price, discounts, net sales, and cost through to gross margin using public Contoso sample data.
-- **[Delivery performance and customer satisfaction](https://aalaklabi.com/en/work/delivery-reviews/)** · An analysis of public Olist marketplace data that compares promised and actual delivery dates with customer review scores.
+- **[Commercial and sales performance](https://aalaklabi.com/en/work/sales-and-orders/)** · A Power BI report that traces list price, discounts, net sales, and cost through to gross margin using public Contoso sample data. [SQL example](https://github.com/aalaklabi/retail-margin-analysis)
+- **[Delivery performance and customer satisfaction](https://aalaklabi.com/en/work/delivery-reviews/)** · An analysis of public Olist marketplace data that compares promised and actual delivery dates with customer review scores. [SQL example](https://github.com/aalaklabi/delivery-review-analysis)
 - **[Riyadh · A Decade of Transformation](https://aalaklabi.com/riyadh/)** · An interactive data story that brings Riyadh’s published indicators together in a browsable timeline.
 
 ## Tools and methods
