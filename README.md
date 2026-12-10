@@ -12,13 +12,19 @@ I build reporting and analytics workflows from Riyadh, Saudi Arabia. My work con
 
 [Website](https://aalaklabi.com/en/) · [LinkedIn](https://www.linkedin.com/in/aalaklabi/)
 
-## Selected work
+## Business Intelligence & Commercial Analytics
 
-- **[Commercial and sales performance](https://aalaklabi.com/en/work/sales-and-orders/)** · A Power BI report that traces list price, discounts, net sales, and cost through to gross margin using public Contoso sample data. [SQL example](https://github.com/aalaklabi/retail-margin-analysis)
-- **[Delivery performance and customer satisfaction](https://aalaklabi.com/en/work/delivery-reviews/)** · An analysis of public Olist marketplace data that compares promised and actual delivery dates with customer review scores. [SQL example](https://github.com/aalaklabi/delivery-review-analysis)
-- **[Riyadh · A Decade of Transformation](https://aalaklabi.com/riyadh/)** · An interactive data story that brings Riyadh’s published indicators together in a browsable timeline.
+- **[Commercial and sales performance](https://github.com/aalaklabi/retail-margin-analysis)** · Trace discounts and cost through to gross margin in the Contoso sample.
+- **[Delivery performance and customer satisfaction](https://github.com/aalaklabi/delivery-review-analysis)** · Compare promised dates with delivery outcomes and customer review scores.
+- **[Waha Stores](https://github.com/aalaklabi/waha-retail-training)** · A fictional Saudi retailer used to teach SQL, Power BI, and reconciliation.
 
-## Tools and methods
+## Open Data & Research
 
-- **Analytics and BI** · SQL, Power BI, DAX, Power Query, Excel
-- **AI workflows** · Context engineering, agent orchestration, and review with Codex and Claude. [Practical Claude AI Guide](https://aalaklabi.com/en/library/claude-ai-guide/)
+- **[Riyadh Open Data](https://github.com/aalaklabi/riyadh-open-data)** · Traceable data behind an [interactive study](https://aalaklabi.com/riyadh/) of Riyadh’s transformation.
+- **[Saudi electricity generation mix](https://github.com/aalaklabi/saudi-electricity-mix)** · Explore a 25-year GCC generation series and changes in Saudi Arabia’s fuel mix.
+
+## AI Systems
+
+- **[Practical Claude AI Guide](https://aalaklabi.com/en/library/claude-ai-guide/)** · Structure an AI-assisted workflow around context, verification, and human review.
+
+**Tools** · SQL, Power BI, DAX, Power Query, Excel, Python, Codex, and Claude.
