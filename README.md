@@ -16,7 +16,8 @@ I build analytics around commercial and operational decisions. I trace questions
 
 - **[Commercial and sales performance](https://github.com/aalaklabi/retail-margin-analysis)** · Trace discounts and cost through to gross margin in the Contoso sample.
 - **[Delivery performance and customer satisfaction](https://github.com/aalaklabi/delivery-review-analysis)** · Compare promised dates with delivery outcomes and customer review scores.
-- **[Waha Stores](https://github.com/aalaklabi/waha-retail-training)** · A fictional Saudi retailer for learning SQL, Power BI, and how to reconcile the two.
+- **[Waha Stores](https://github.com/aalaklabi/waha-retail-training)** · Download the standalone fictional Saudi retail dataset and reconcile PostgreSQL results with Power BI.
+- **[Employee attrition](https://github.com/aalaklabi/employee-attrition-analysis)** · Compare overtime, tenure and attrition using IBM’s fictional HR sample.
 
 ## Open Data & Research
 
@@ -25,6 +26,6 @@ I build analytics around commercial and operational decisions. I trace questions
 
 ## AI Systems
 
-- **[Practical Claude AI Guide](https://aalaklabi.com/en/library/claude-ai-guide/)** · Structure an AI-assisted workflow around context, verification, and human review.
+- **[AI Workflow Framework](https://github.com/aalaklabi/ai-workflow-framework)** · Prepare a bounded context packet, verify its figures independently, and record human approval before release. [Practical Claude AI Guide](https://aalaklabi.com/en/library/claude-ai-guide/)
 
 **Tools** · SQL, Power BI, DAX, Power Query, Excel, Python, Codex, and Claude.
