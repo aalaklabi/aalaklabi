@@ -8,6 +8,8 @@
 
 **Commercial Analytics · Business Intelligence · AI Systems**
 
+**Featured projects** · [Riyadh Open Data](https://github.com/aalaklabi/riyadh-open-data/blob/main/README.md) · [Waha Retail Training](https://github.com/aalaklabi/waha-retail-training/blob/main/README.md) · [Retail Margin Analysis](https://github.com/aalaklabi/retail-margin-analysis/blob/main/README.md)
+
 I build analytics around commercial and operational decisions. I trace questions about margin, delivery, and performance back to their source data, then carry the logic through to the model and report. I apply the same discipline to AI workflows by defining what the system can use and what a person needs to verify.
 
 [Website](https://aalaklabi.com/en/) · [LinkedIn](https://www.linkedin.com/in/aalaklabi/)
